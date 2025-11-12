@@ -1,0 +1,19 @@
+* {
+    font-family: Roboto,sans-serif;
+}
+
+.titulo-portal {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #3fc0f3de;
+    letter-spacing: -1px;
+}
+.titulo-portal span {
+    color: #ec4daf9c; /* destaque */
+}
+
+.footer-custom {
+    background-color: #3fc0f394; /* qualquer cor que quiser */
+    color: white;
+    padding: 20px 0;
+}

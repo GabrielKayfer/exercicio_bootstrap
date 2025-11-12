@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal Cidade</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+    <header class="bg-light border-bottom"> <!-- coloquei o fundo branco para separar, depois uma linha para separar o cabeçalho -->
+        <div class="container d-flex justify-content-between align-items-center py-3"> <!-- container centralizou, dflex transforma em um container flex, justi.. primeiro elemento colado a esquerda e segundo a direita
+    align.. alinhou os elemtnos, py-3 adicionou padding vertical(pad..top-1rem pad..bot-1rem) aumentou largura do header-->
+            <h1 class="titulo-portal m-0">Portal <span>Grande Vitória</span></h1> <!-- m-0 tira as margens -->
+
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Busque no site">
+            <button class="btn btn-outline-primary btn-sm" type="submit">Pesquisar</button>
+        </form>
+        <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container">
+
+            <!-- Botão Mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="menu-principal">
+                <ul class="navbar-nav me-auto">
+
+                    <!-- CULTURA -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Cultura
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Teatro</a></li>
+                            <li><a class="dropdown-item" href="#">Shows e Festivais</a></li>
+                            <li><a class="dropdown-item" href="#">Museus e Galerias</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- ECONOMIA -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Economia
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Indústria</a></li>
+                            <li><a class="dropdown-item" href="#">Vagas de emprego</a></li>
+                            <li><a class="dropdown-item" href="#">Imposto de renda</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- ESPORTES -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Esportes
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Campeonatos estaduais</a></li>
+                            <li><a class="dropdown-item" href="#">Incrição para o campeonato municipal</a></li>
+                            <li><a class="dropdown-item" href="#">Projetos gratuitos</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</div>
+</header>
+    <div class="container my-5">
+    <div class="row">
+
+        <!-- Coluna principal -->
+        <div class="col-md-8">
+
+            <!-- Em destaque -->
+            <h2 class="mb-4">Em destaque</h2>
+            <article class="row g-3 mt-4 border rounded p-3 shadow-sm">
+                <div class="col-md-4">
+                    <img class="img-fluid" src="https://placehold.co/260x260" alt="teste" />
+                </div>
+                <div class="col-md-8">
+                    <a href="#" class="text-decoration-none text-dark">
+                        <h3 class="fs-4 lh-sm" >
+                            Especialistas e gestores públicos discutem os impactos da adoção da tarifa zero no transporte coletivo. Como essa medida poderia afetar o bolso do cidadão, a economia da cidade e a sustentabilidade ambiental? Descubra os desafios e benefícios desse modelo que já é realidade em algumas cidades do mundo.
+                        </h3>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Últimas notícias -->
+            <h2 class="mb-4 mt-5">Últimas notícias</h2>
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <article class="border rounded p-3 shadow-sm">
+                        <a href="#" class="text-decoration-none text-dark">
+                            <img class="img-fluid" src="https://placehold.co/180x180" alt="teste" />
+                            <h4 class="h5 mt-2">Entrega de moradia pela prefeitura da Serra</h4>
+                            <time class="d-block text-muted">11/11/2025</time>
+                        </a>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="border rounded p-3 shadow-sm">
+                        <a href="#" class="text-decoration-none text-dark">
+                            <img class="img-fluid" src="https://placehold.co/180x180" alt="teste" />
+                            <h4 class="h5 mt-2">Vitória recebe festival Semear pela 2° vez</h4>
+                            <time class="d-block text-muted">11/11/2025</time>
+                        </a>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="border rounded p-3 shadow-sm">
+                        <a href="#" class="text-decoration-none text-dark">
+                            <img class="img-fluid" src="https://placehold.co/180x180" alt="teste" />
+                            <h4 class="h5 mt-2">O final de semana será com chuva no estado</h4>
+                            <time class="d-block text-muted">10/11/2025</time>
+                        </a>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="border rounded p-3 shadow-sm">
+                        <a href="#" class="text-decoration-none text-dark">
+                            <img class="img-fluid" src="https://placehold.co/180x180" alt="teste" />
+                            <h4 class="h5 mt-2">Cariacica ganhará novas estradas</h4>
+                            <time class="d-block text-muted">09/11/2025</time>
+                        </a>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="border rounded p-3 shadow-sm">
+                        <a href="#" class="text-decoration-none text-dark">
+                            <img class="img-fluid" src="https://placehold.co/180x180" alt="teste" />
+                            <h4 class="h5 mt-2">Feira de adoção toma conta do centro de Serra</h4>
+                            <time class="d-block text-muted">08/11/2025</time>
+                        </a>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="border rounded p-3 shadow-sm">
+                        <a href="#" class="text-decoration-none text-dark">
+                            <img class="img-fluid" src="https://placehold.co/180x180" alt="teste" />
+                            <h4 class="h5 mt-2">Confira as listas liberadas para banho</h4>
+                            <time class="d-block text-muted">03/11/2025</time>
+                        </a>
+                    </article>
+                </div>
+            </div>
+            
+
+        </div> <!-- fim col-md-8 -->
+
+        <!-- Coluna lateral de anunciantes -->
+        <div class="col-md-4 text-center">
+            <h2 class="mb-4">Anunciantes</h2>
+
+            <div>
+                <div class="mb-3">
+                    <img class="img-fluid" src="https://placehold.co/300x300" alt="Anunciante 1">
+                    <p class="mt-2 mb-0">Anunciante 1</p>
+                </div>
+                <div class="mb-3">
+                    <img class="img-fluid" src="https://placehold.co/300x300" alt="Anunciante 2">
+                    <p class="mt-2 mb-0">Anunciante 2</p>
+                </div>
+                <div>
+                    <img class="img-fluid" src="https://placehold.co/300x300" alt="Anunciante 3">
+                    <p class="mt-2 mb-0">Anunciante 3</p>
+                </div>
+            </div>
+        </div> <!-- fim col-md-4 -->
+
+    </div> <!-- fim row -->
+    <div class="container my-5 border rounded p-3 shadow-sm mx-auto">
+    <div class="row">
+        <div class="col">
+            <h2>Última chamada para o Progama Minha Casa</h2>
+            <form>
+                <label class="form-label" for="nome">Seu nome</label>
+                <input class="form-control mb-2" type="text" id="nome" />
+
+                <label class="form-label" for="email">Seu e-mail</label>
+                <input class="form-control mb-2" type="email" id="email" />
+
+                <label class="form-label" for="telefone">Seu telefone:</label>
+                <input class="form-control mb-2" type="number" id="telefone" />
+
+                <button type="submit" class="btn btn-success mt-3">Enviar</button>
+            </form>
+        </div>
+    </div>
+</div>
+</div> <!-- fim container -->
+<footer class="footer-custom">
+    <div class="container">
+        <p>
+            2025 &copy; Governo do Estado do Espírito Santo (Governo ES) <br>
+            Praça João Clímaco, 000 - Cidade Alta, Centro <br>
+            CEP: 29000-000 - Vitória / ES <br>
+            Tel.: (27) 0000-0000
+        </p>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
